@@ -1,0 +1,146 @@
+body{
+	background-color: steelblue;
+  font-family: georgia;
+}
+div.meni{
+  width: 100%;
+}
+ul.meni{
+  list-style-type: none;
+  margin: 0;
+  padding: 10px 0px;
+  text-align: center;
+}
+li#meni{
+  display: inline;
+  background-color: aliceblue;
+  border-radius: 20px;
+  padding: 10px 15px;
+  margin: 5px;
+}
+#meni:visited{
+  background-color: lightsteelblue;
+}
+#meni:hover{
+  background-color: lightblue;
+  cursor: pointer;
+  transition-duration: 0.5s;
+}
+#meni:active{
+  background-color: lightskyblue;
+}
+a{
+  text-decoration: none;
+  color: royalblue;
+}
+a:visited{
+  color: indigo;
+}
+a:active{
+  color: lavender;
+}
+h1, h2{
+	color: aliceblue;
+  text-align: center;
+}
+p{
+  text-align: justify;
+  margin: 0px 25px;
+  text-indent: 15px;
+  line-height: 1.1;
+  font-size: 17px;
+  color: aliceblue;
+}
+table{
+  width: 100%;
+  border: 2px solid black;
+  border-collapse: collapse;
+ }
+th{
+  background-color: maroon;
+  color: lightyellow;
+}
+tr, th, td{
+  text-align: left;
+  padding: 5px;
+}
+tr{
+  background-color: steelblue;
+  color: aliceblue;
+}
+tr:nth-child(even){
+  background-color: aliceblue;
+  color: black;
+}
+.tabela{
+  margin: 20px;
+}
+.lokacija{
+  text-align: center;
+}
+.osnivanje{
+  text-align: center;
+}
+span{
+  vertical-align: super;
+  font-size: 10px;
+}
+.sajamtext{
+  text-align: center;
+  margin: 0px 20px;
+}
+.posetite{
+  text-align: center;
+}
+.sajam{
+  color: lightsteelblue;
+}
+.sajam:hover{
+  color: aliceblue;
+}
+form{
+  background-color: teal;
+  margin: 20px;
+  border: 2px solid black;
+  border-radius: 5px;
+}
+button{
+  background-color: ;
+  padding: 7px 15px;
+  border-radius: 10px;
+}
+button:hover{
+  background-color: plum;
+  cursor: pointer;
+  transition-duration: 0.5s;
+}
+.galerija{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slike{
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: 550px;
+  margin: 15px;
+  padding: 25px;
+  border: 2px solid gainsboro;
+  border-radius: 10px;
+}
+img{
+  position: relative;
+  width: 100%;
+  border: 1.5px solid black;
+  border-radius: 7px;
+}
+.pan{
+  margin-top: 35px;
+}
+h2{
+  margin-top: 15px;
+  position: relative;
+  display: block;
+}
